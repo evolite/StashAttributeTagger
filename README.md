@@ -1,6 +1,6 @@
 # Performer Attribute Tagger
 
-[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/evolite/StashAttributeTagger/badge)](https://scorecard.dev/viewer/?uri=github.com/evolite/StashAttributeTagger)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/evolite/StashAttributeTagger/badge)](https://scorecard.dev/viewer/?uri=github.com/evolite/StashAttributeTagger) [![Quality gate](https://sonar.slashdir.net/api/project_badges/measure?project=StashAttributeTagger&metric=alert_status&token=sqb_0a0a181fe6066517637dc29886652bc201ae99fa)](https://sonar.slashdir.net/dashboard?id=StashAttributeTagger) [![Security rating](https://sonar.slashdir.net/api/project_badges/measure?project=StashAttributeTagger&metric=security_rating&token=sqb_0a0a181fe6066517637dc29886652bc201ae99fa)](https://sonar.slashdir.net/dashboard?id=StashAttributeTagger)
 
 A [Stash](https://github.com/stashapp/stash) plugin that adds tags to performers
 based on their built-in attributes which i see as stable and intrinsic — **ethnicity, eye color, and height**.
