@@ -53,7 +53,7 @@ The mappings are hardcoded in `plugin/performerAttributeTagger.py`; edit the
 
 ## Install
 
-Install using Stash PLugin system form index https://surging9143.codeberg.page/index.yml
+Install using Stash PLugin system form index https://evolite.github.io/stash-index/index.yml
 Requires `stashapp-tools` (bundled in the official Stash Docker image).
 
 ## Usage
