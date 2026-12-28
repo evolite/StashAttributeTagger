@@ -1,5 +1,7 @@
 # Performer Attribute Tagger
 
+[![CodeQL](https://github.com/evolite/StashAttributeTagger/actions/workflows/github-code-scanning/codeql/badge.svg)](https://github.com/evolite/StashAttributeTagger/security/code-scanning) [![Dependabot enabled](https://img.shields.io/badge/Dependabot-enabled-brightgreen?logo=dependabot)](https://github.com/evolite/StashAttributeTagger/network/updates)
+
 A [Stash](https://github.com/stashapp/stash) plugin that adds tags to performers
 based on their built-in attributes which i see as stable and intrinsic — **ethnicity, eye color, and height**.
 
