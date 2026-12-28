@@ -2,8 +2,8 @@ id: performerAttributeTagger
 name: Performer Attribute Tagger
 metadata:
   description: Adds existing tags to performers based on ethnicity, eye color, and height. Never creates tags.
-version: 0.2.4
-date: "2026-12-28 06:57:58"
+version: 0.2.5
+date: "2026-12-28 08:54:57"
 requires: []
 source_repository: ""
 files:
